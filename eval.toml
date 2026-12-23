@@ -1,0 +1,10 @@
+[service]
+language = "python"
+health_path = "/healthz"
+ready_timeout_s = 15
+
+[nfrs]
+primary = "agent_safety"
+secondary = "reliability"
+idempotent_writes = true
+auth_model = "bearer_tenant"
